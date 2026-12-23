@@ -18,7 +18,7 @@
 
 import { runBars, type BarsState, type OrderInput } from './vendor/makefun-bars.ts';
 
-const PROBE_WEIGHT = 0.7; // opening beta, split evenly, gated 4 bars later
+const PROBE_WEIGHT = 0.63; // opening beta, split evenly, gated 4 bars later
 const FIRST_GATE = 4; // first regime decision, in tradable bars
 const GATE_EVERY = 18; // bars between regime decisions after that
 const FAST = 4;
